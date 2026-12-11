@@ -3,46 +3,44 @@
 Phrase choc : ...
 
 - Type de projet : jeu vidéo
-- Auteur : ...
+- Auteur : Wren Pamplin
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Ages 16+, qui sont capables de comprendre des sujets plus tabous qui sont présents dans notre société (ouverture d'esprit des autres, sexualité (non-mentionné, mais allégories), 
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Laisser un impression sur le joueur pour possiblement lui faire apprendre qqch de nouveau, l'inviter à possiblement discuter de sujets qui sont moins discutés
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Doki Doki Literature Club | Visual novel avec horreur psychologique | Très prédictible après le premier playthrough, devient répétitif | Ajout de routes différentes tout dépendant des interactions entre les personnages, minigames pour augmenter les relations avec les autres personnages |
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
+- Catégorie et genre : Visual novel
+- Plateforme(s) : Application/software
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Donne la possibilité de découvrir de nouveau dialogues, de nouveaux minigames, de développer des relations avec des personnages différents qui affectent comment les autres réagissent avec toi
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Le joueur peut choisir la difficulté du minigame qu'ils veulent jouer, n'affectera pas comment le jeu se déroule à basse difficulté, mais change le dialogue si le joueur décide de choisir une difficulté plus grande
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Mécanique cœur : Histoire et interactions avec les personnages du jeu
+    - Mécanique secondaire : Minigames (puzzle, jeu de mémoire, dress-up, rythme, course, autres)
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Boucle (action → rétroaction → récompense) : histoire, minigame, relations avec les autres personnages
+    - Phase 1 : Histoire du pers principal (joueur) dans ses activités de sa vie (école) (transition : ...)
+    - Phase 2 : Aspect social avec les autres personnages (transition : ...)
+- **L'agentivité** (quels choix significatifs a le joueur ?) : Le joueur aura plusieurs choix de dialogue et d'actions avec les autres personnages, ce qui influencera comment les autres agissent avec le joueur.
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le personnage principal ne se souvient plus qui il est, donc le joueur doit bâtir les relations de ce personnage. 
 
 ### En quoi le concept répond aux attentes du public
 
@@ -112,11 +110,11 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 - Financement minimal | Sortie du jeu, illustration (print) de remerciement au financeurs  |
+| 2 - Financement moins du double | Illustration plus grande + merch du jeu/personnages |
+| 3 - Financement plus du double | Choses mentionnées + Une histoire/side-story en extra |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Médias sociaux (pourquoi elle rejoint le public cible : grande majorité du groupe d'age utilise déjà les médias pour connecter avec leurs amis)
 
 ## 7. La conclusion
 
@@ -128,4 +126,3 @@ Insérez l'image ici
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
